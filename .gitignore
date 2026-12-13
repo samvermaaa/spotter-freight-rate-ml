@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+node_modules/
+data/train-test.csv
+data/validation.csv
+data/validation-predictions-template.csv
+reports/assessment_brief.pdf
+LOOM_TALKING_POINTS.md
